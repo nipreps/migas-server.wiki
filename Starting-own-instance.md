@@ -5,7 +5,9 @@ Everything needed to run the migas service is bundled and usable with `docker co
 
 1) `git clone https://github.com/nipreps/migas-server.git`
 2) `cd migas-server`
-3) `docker compose up`
+3) `make compose-up`
+
+Note: You may need to have `hatch` for proper versioning.
 
 # Local
 If you want to install and run the server locally, you can install this package with pip:
